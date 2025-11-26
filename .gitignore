@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django stuff
+db.sqlite3
+*.sqlite3
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Django migration cache
+*/migrations/__pycache__/
+
+# MySQL client files 
+*.sql
